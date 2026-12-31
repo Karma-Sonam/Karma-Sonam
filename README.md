@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm [Your Name]! 👋
+# Hi, I'm Karma Sonam! 👋
 
 ### Developer • Student • Curious Builder
 
@@ -16,11 +16,8 @@ Welcome to my GitHub! I enjoy building practical projects, exploring new technol
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [Bhutanese Sign Language Research](#) | Exploring sign language recognition and generation | Python, Deep Learning |
-| [Student Club Database](#) | Relational database for managing clubs, members and events | SQL, MySQL |
-| [Project Three](#) | Add a short description | Add your stack |
+| [Project](#) | Add a short description | Add your stack |
 
-> Replace `#` with links to your repositories and update the project details.
 
 ## 🧰 Toolbox
 
@@ -44,8 +41,8 @@ Welcome to my GitHub! I enjoy building practical projects, exploring new technol
 
 ## 🤝 Connect with me
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- Email: your.email@example.com
+- GitHub: [@Karma-Sonam](https://github.com/Karma-Sonam)
+- Email: karmasonam1738@gmail.com
 
 ---
 <div align="center"><sub>Thanks for visiting my profile! ✨</sub></div>
